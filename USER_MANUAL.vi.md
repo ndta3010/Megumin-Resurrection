@@ -70,20 +70,13 @@ pip install tensorflow tensorflow-hub sounddevice numpy
      `Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)`
 3. Giữ cửa sổ terminal này chạy ngầm. *(Lưu ý: Nếu host TTS server trên PC thứ 2, nhớ cập nhật URL TTS trong `renderer.js` thành IP local của máy đó)*.
 
-### Bước 4: Khởi chạy Megumin Client
+### Bước 4: Khởi Chạy Megumin Client
 
-1. Mở terminal bên trong thư mục repository **Megumin Client**.
-2. Cài đặt các thư viện Node.js (chỉ cần làm lần đầu):
-   ```cmd
-   npm install
-   ```
-3. Khởi chạy ứng dụng:
-   ```cmd
-   npm start
-   ```
-   Megumin sẽ xuất hiện trên màn hình desktop của bạn ngay sau đó.
+1. Mở thư mục **Megumin Client** và nhấp đúp vào tệp **`start.bat`**.
+2. Trong lần chạy đầu tiên, tập lệnh sẽ tự động cài đặt các gói phụ thuộc Node.js cần thiết trước khi khởi động ứng dụng.
+3. Megumin sẽ xuất hiện trên màn hình máy tính của bạn ngay sau khi khởi động.
 
----
+*(Cách thay thế: Bạn cũng có thể mở terminal trong thư mục và chạy thủ công lệnh `npm install`, sau đó chạy `npm start`.)*
 
 ## 3. Các tính năng nổi bật
 
