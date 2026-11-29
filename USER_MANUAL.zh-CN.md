@@ -70,20 +70,13 @@ pip install tensorflow tensorflow-hub sounddevice numpy
      `Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)`
 3. 保持该终端窗口在后台运行。*(注意：如果在第二台 PC 上托管 TTS 服务器，请同步修改 `renderer.js` 中的 TTS 地址为其局域网 IP)*。
 
-### 步骤 4: 启动 Megumin 客户端
+### 步骤 4：启动惠惠客户端
 
-1. 在 **Megumin Client** 仓库文件夹内打开终端。
-2. 安装 Node.js 依赖项（仅首次需要）：
-   ```cmd
-   npm install
-   ```
-3. 启动应用：
-   ```cmd
-   npm start
-   ```
-   启动后不久，惠惠 (Megumin) 就会出现在您的桌面上。
+1. 打开 **Megumin Client** 文件夹，双击运行 **`start.bat`**。
+2. 首次启动时，脚本会自动安装所需的 Node.js 依赖项，随后启动应用程序。
+3. 启动后不久，惠惠便会出现在你的桌面上。
 
----
+*（备选方式：你也可以在文件夹内打开终端，手动运行 `npm install`，再运行 `npm start` 启动。）*
 
 ## 3. 特色功能亮点
 
