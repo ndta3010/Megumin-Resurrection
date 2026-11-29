@@ -72,18 +72,11 @@ pip install tensorflow tensorflow-hub sounddevice numpy
 
 ### Step 4: Launch the Megumin Client
 
-1. Open a terminal inside the **Megumin Client** repository folder.
-2. Install the Node.js dependencies (first time only):
-   ```cmd
-   npm install
-   ```
-3. Start the application:
-   ```cmd
-   npm start
-   ```
-   Megumin will appear on your desktop shortly after startup.
+1. Open the **Megumin Client** folder and double-click **`start.bat`**.
+2. On first launch, the script will automatically install the required Node.js dependencies before starting the application.
+3. Megumin will appear on your desktop shortly after startup.
 
----
+*(Alternative: You can also open a terminal in the folder and run `npm install` followed by `npm start` manually.)*
 
 ## 3. Highlighted Features
 
