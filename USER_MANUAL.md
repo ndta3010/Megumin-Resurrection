@@ -76,7 +76,7 @@ pip install tensorflow tensorflow-hub sounddevice numpy
 2. On first launch, the script will automatically install the required Node.js dependencies before starting the application.
 3. Megumin will appear on your desktop shortly after startup.
 
-*(Alternative: You can also open a terminal in the folder and run `npm install` followed by `npm start` manually.)*
+---
 
 ## 3. Highlighted Features
 
