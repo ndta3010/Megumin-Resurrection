@@ -76,7 +76,7 @@ pip install tensorflow tensorflow-hub sounddevice numpy
 2. 初回起動時は、アプリケーションが起動する前に必要な Node.js 依存関係が自動的にインストールされます。
 3. 起動後まもなく、デスクトップにめぐみんが表示されます。
 
-*（補足：フォルダ内でターミナルを開き、`npm install` に続けて `npm start` を手動で実行して起動することも可能です。）*
+---
 
 ## 3. 主要機能
 
