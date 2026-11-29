@@ -76,7 +76,7 @@ pip install tensorflow tensorflow-hub sounddevice numpy
 2. 首次启动时，脚本会自动安装所需的 Node.js 依赖项，随后启动应用程序。
 3. 启动后不久，惠惠便会出现在你的桌面上。
 
-*（备选方式：你也可以在文件夹内打开终端，手动运行 `npm install`，再运行 `npm start` 启动。）*
+---
 
 ## 3. 特色功能亮点
 
