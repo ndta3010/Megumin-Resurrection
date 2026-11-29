@@ -76,7 +76,7 @@ pip install tensorflow tensorflow-hub sounddevice numpy
 2. Trong lần chạy đầu tiên, tập lệnh sẽ tự động cài đặt các gói phụ thuộc Node.js cần thiết trước khi khởi động ứng dụng.
 3. Megumin sẽ xuất hiện trên màn hình máy tính của bạn ngay sau khi khởi động.
 
-*(Cách thay thế: Bạn cũng có thể mở terminal trong thư mục và chạy thủ công lệnh `npm install`, sau đó chạy `npm start`.)*
+---
 
 ## 3. Các tính năng nổi bật
 
